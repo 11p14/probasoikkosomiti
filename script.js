@@ -68,7 +68,7 @@ async function setUser(){let url='',nm=me.username||'?';if(staff)url='icons/icon
  $('#ub').innerHTML=`<span>${ini}</span>${img}`;
  $('#ud').innerHTML=`<div class="uinfo"><b>${e(nm)}</b><small>${{super_admin:'Super Admin',accountant:'হিসাবরক্ষক',member:'সাধারণ সদস্য'}[me.role]||''}</small></div>`+`<a onclick="go('profile');$('#ud').hidden=true">👤 প্রোফাইল</a>`+`<a class="lo" onclick="out()">⎋ লগআউট</a>`}
 const NC={dash:'#14532d',memberPay:'#0891b2',memberLoan:'#7c3aed',memberWd:'#ea580c',payApprove:'#16a34a',mem:'#2563eb',sav:'#d97706',wd:'#ea580c',loan:'#9333ea',inex:'#0d9488',cash:'#ca8a04',rep:'#db2777',notice:'#e11d48'};
-const BT=[['dash','ড্যাশবোর্ড','🏠','#14532d'],['memberPay','সঞ্চয়/কিস্তি জমা','💳','#0891b2'],['memberLoan','ঋণের আবেদন','📝','#7c3aed'],['memberWd','উত্তোলন','🏧','#ea580c'],['profile','প্রোফাইল','👤','#db2777']];
+const BT=[['dash','ড্যাশবোর্ড','🏠','#14532d'],['memberPay','সঞ্চয়/কিস্তি','💳','#0891b2'],['memberLoan','ঋণের আবেদন','📝','#7c3aed'],['memberWd','উত্তোলন','🏧','#ea580c'],['profile','প্রোফাইল','👤','#db2777']];
 const NI={dash:'🏠',memberPay:'💳',memberLoan:'📝',memberWd:'🏧',payApprove:'✅',mem:'👥',sav:'💰',wd:'🏧',loan:'🏦',inex:'📊',cash:'💵',rep:'📑',notice:'📢'};
 const REQK=['payApprove','loan','wd'],BID={payApprove:[],loan:[],wd:[]};
 const seenGet=k=>{try{return JSON.parse(localStorage.getItem('seen_'+me.id+'_'+k)||'[]')}catch(_){return[]}};
